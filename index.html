@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Bihar </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="histroy.css">
+    <link rel="stylesheet" href="culture.css">
+    <link rel="stylesheet" href="place.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"> <img src=""></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li> <a href="history.html">History</a></li>
+                    <li> <a href="culture.html"> Culture</a></li>
+                    <li> <a href="place.html"> place</a></li>
+                    
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars " onclick="showMenu( )"></i>
+        </nav>
+        <div class="text-box">
+            <h1> welcome to Bihar</h1>
+            <!-- <p> making website is the basic  skills of a cse students.<br> for this things students wantts to learn HTML,CSS.</p> -->
+            <a href="" class="hero-btn"> visit us to know more</a>
+
+
+        </div>
+    
+</section>
+
+
+<!-- javascript for toggle menu -->
+<script>
+
+    var navlinks=document.getElementById("navlinks");
+    function showMenu(){
+        navlinks.style.right="0"
+    } 
+
+    function hideMenu(){
+        navlinks.style.right="-200px";
+    }
+
+       </script>
+          
+</body>
+</html>
